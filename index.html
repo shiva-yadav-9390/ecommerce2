@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🛒 Online Store</h1>
+
+    <!-- Add Product Section -->
+    <div class="form-section">
+        <h2>Add Product</h2>
+        <input type="text" id="productName" placeholder="Product Name">
+        <input type="number" id="productPrice" placeholder="Product Price">
+        <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Product List -->
+    <div class="products">
+        <h2>Available Products</h2>
+        <div id="productList"></div>
+    </div>
+
+    <!-- Cart Section -->
+    <div class="cart">
+        <h2>Cart</h2>
+        <div id="cartList"></div>
+        <h3>Total: ₹ <span id="total">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
